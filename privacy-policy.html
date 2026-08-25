@@ -36,20 +36,20 @@
       <h1>AI Trainer</h1>
       <p class="subtitle">Datenschutzerklärung / Privacy Policy</p>
     </header>
-
+ 
     <div class="lang-switch">
       <button class="lang-btn active" onclick="setLang('de')">🇩🇪 Deutsch</button>
       <button class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
     </div>
-
+ 
     <!-- GERMAN -->
     <div lang="de">
       <section>
         <h2>1. Verantwortlicher</h2>
         <p>Lars Vizethum<br>Bayern, Deutschland<br>E-Mail: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
-        <p class="date">Stand: Juli 2026</p>
+        <p class="date">Stand: August 2026</p>
       </section>
-
+ 
       <section>
         <h2>2. Welche Daten wir verarbeiten</h2>
         <div class="highlight">
@@ -65,66 +65,75 @@
           <li>Benachrichtigungseinstellungen</li>
         </ul>
       </section>
-
+ 
       <section>
         <h2>3. KI-Funktionen & Datenübertragung</h2>
         <p>Für die Erstellung von KI-generierten Plänen und Analysen werden deine <strong>Eingaben</strong> (Ziele, Körperdaten, Ernährungsprofil) verschlüsselt an unseren Backend-Server übertragen:</p>
         <ul>
           <li><strong>Supabase</strong> (EU, Frankfurt/Main): Als sicherer Proxy-Server. Deine Daten werden dort <strong>nicht dauerhaft gespeichert</strong>.</li>
-          <li><strong>Groq API</strong>: Verarbeitung der KI-Anfragen. Eingaben werden für die Verarbeitung weitergeleitet und danach nicht gespeichert.</li>
+          <li><strong>Groq API</strong>, <strong>Google Gemini API</strong> und <strong>Cerebras API</strong>: Verarbeitung der KI-Anfragen. Aus Zuverlässigkeitsgründen wird automatisch zwischen diesen Anbietern gewechselt, falls einer nicht verfügbar ist. Eingaben werden für die Verarbeitung weitergeleitet und danach nicht dauerhaft gespeichert.</li>
         </ul>
-        <p>Alle Übertragungen erfolgen verschlüsselt via HTTPS/TLS. Der API-Schlüssel ist ausschließlich auf unserem Server hinterlegt und nicht im App-Code enthalten.</p>
+        <p>Alle Übertragungen erfolgen verschlüsselt via HTTPS/TLS. Die API-Schlüssel sind ausschließlich auf unserem Server hinterlegt und nicht im App-Code enthalten.</p>
       </section>
-
+ 
       <section>
-        <h2>4. Drittanbieter</h2>
+        <h2>4. Werbung</h2>
+        <p>Wir zeigen Werbung über <strong>Google AdMob</strong> an, um die App kostenlos anbieten zu können. AdMob kann dafür Geräte-Kennungen (Werbe-ID) und Nutzungsdaten verarbeiten, um Anzeigen anzuzeigen und deren Wirksamkeit zu messen.</p>
+        <p>Nutzer im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz werden beim ersten App-Start um Einwilligung gebeten (Consent-Management-Plattform gemäß IAB TCF). Diese Einwilligung kann jederzeit in den App-Einstellungen unter „Werbe-Datenschutz" geändert werden. Ohne Einwilligung werden nur nicht-personalisierte Anzeigen ausgeliefert.</p>
+        <p>Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      </section>
+ 
+      <section>
+        <h2>5. Drittanbieter im Überblick</h2>
         <ul>
           <li><strong>Supabase Inc.</strong> – EU-Server, Frankfurt. <a href="https://supabase.com/privacy" target="_blank">Datenschutz</a></li>
           <li><strong>Groq Inc.</strong> – KI-Verarbeitung. <a href="https://groq.com/privacy-policy/" target="_blank">Datenschutz</a></li>
+          <li><strong>Google (Gemini API & AdMob)</strong> – KI-Verarbeitung und Werbung. <a href="https://policies.google.com/privacy" target="_blank">Datenschutz</a></li>
+          <li><strong>Cerebras Systems Inc.</strong> – KI-Verarbeitung. <a href="https://www.cerebras.ai/privacy-policy" target="_blank">Datenschutz</a></li>
           <li><strong>Open Food Facts</strong> – Öffentliche Lebensmitteldatenbank für Barcode-Scanner. Keine Registrierung, keine personenbezogenen Daten.</li>
         </ul>
       </section>
-
+ 
       <section>
-        <h2>5. Fortschrittsfotos</h2>
-        <p>Fotos die du in der App aufnimmst werden <strong>ausschließlich lokal</strong> auf deinem Gerät gespeichert. Sie werden niemals an unsere Server oder Dritte übertragen.</p>
+        <h2>6. Fortschrittsfotos</h2>
+        <p>Fotos die du in der App aufnimmst werden <strong>ausschließlich lokal</strong> auf deinem Gerät gespeichert. Sie werden niemals an unsere Server oder Dritte übertragen. Nimmst du deine Fotos in ein Backup auf, verlassen sie dein Gerät nur, wenn du die Backup-Datei selbst teilst (z.B. per E-Mail oder Cloud-Speicher).</p>
       </section>
-
+ 
       <section>
-        <h2>6. Push-Benachrichtigungen</h2>
+        <h2>7. Push-Benachrichtigungen</h2>
         <p>Push-Benachrichtigungen werden lokal auf deinem Gerät geplant und versendet. Es werden keine Daten für Push-Benachrichtigungen an externe Server übermittelt.</p>
       </section>
-
+ 
       <section>
-        <h2>7. Google Health Connect (Android)</h2>
+        <h2>8. Google Health Connect (Android)</h2>
         <p>Wenn du Health Connect verbindest, liest die App Gesundheitsdaten (Gewicht, Schritte, Kalorien, Workouts) von Google Health Connect. Diese Daten werden <strong>nicht an unsere Server übertragen</strong> – sie werden nur lokal in der App verwendet.</p>
       </section>
-
+ 
       <section>
-        <h2>8. Deine Rechte (DSGVO)</h2>
+        <h2>9. Deine Rechte (DSGVO)</h2>
         <ul>
           <li><strong>Auskunft:</strong> Du hast das Recht zu erfahren, welche Daten wir verarbeiten.</li>
           <li><strong>Löschung:</strong> Da alle Daten lokal gespeichert sind, kannst du sie jederzeit durch Deinstallation der App vollständig löschen.</li>
-          <li><strong>Widerruf:</strong> Du kannst erteilte Berechtigungen jederzeit in den App-Einstellungen deines Geräts widerrufen.</li>
+          <li><strong>Widerruf:</strong> Du kannst erteilte Berechtigungen sowie deine Werbe-Einwilligung jederzeit in den App-Einstellungen widerrufen.</li>
           <li><strong>Beschwerde:</strong> Du hast das Recht, dich bei einer Datenschutzbehörde zu beschweren.</li>
         </ul>
         <p>Für Anfragen wende dich an: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
       </section>
-
+ 
       <section>
-        <h2>9. Änderungen dieser Datenschutzerklärung</h2>
+        <h2>10. Änderungen dieser Datenschutzerklärung</h2>
         <p>Wir behalten uns vor, diese Datenschutzerklärung zu aktualisieren. Die aktuelle Version ist stets unter dieser URL abrufbar. Bei wesentlichen Änderungen informieren wir dich in der App.</p>
       </section>
     </div>
-
+ 
     <!-- ENGLISH -->
     <div lang="en">
       <section>
         <h2>1. Controller</h2>
         <p>Lars Vizethum<br>Bavaria, Germany<br>Email: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
-        <p class="date">Last updated: July 2026</p>
+        <p class="date">Last updated: August 2026</p>
       </section>
-
+ 
       <section>
         <h2>2. Data We Process</h2>
         <div class="highlight">
@@ -140,64 +149,73 @@
           <li>Notification settings</li>
         </ul>
       </section>
-
+ 
       <section>
         <h2>3. AI Features & Data Transfer</h2>
         <p>For AI-generated plans and analyses, your <strong>inputs</strong> (goals, body data, nutrition profile) are encrypted and transmitted to our backend server:</p>
         <ul>
           <li><strong>Supabase</strong> (EU, Frankfurt/Main): Secure proxy server. Your data is <strong>not permanently stored</strong> there.</li>
-          <li><strong>Groq API</strong>: AI processing. Inputs are forwarded for processing and not stored afterward.</li>
+          <li><strong>Groq API</strong>, <strong>Google Gemini API</strong> and <strong>Cerebras API</strong>: AI processing. For reliability, the app automatically switches between these providers if one is unavailable. Inputs are forwarded for processing and not permanently stored afterward.</li>
         </ul>
-        <p>All transmissions are encrypted via HTTPS/TLS. The API key is stored exclusively on our server and not included in the app code.</p>
+        <p>All transmissions are encrypted via HTTPS/TLS. API keys are stored exclusively on our server and are not included in the app code.</p>
       </section>
-
+ 
       <section>
-        <h2>4. Third Parties</h2>
+        <h2>4. Advertising</h2>
+        <p>We display ads through <strong>Google AdMob</strong> to keep the app free to use. AdMob may process device identifiers (advertising ID) and usage data to serve ads and measure their effectiveness.</p>
+        <p>Users in the European Economic Area, the United Kingdom and Switzerland are asked for consent on first app launch (consent management platform per IAB TCF). This consent can be changed at any time in the app settings under "Ad privacy". Without consent, only non-personalised ads are served.</p>
+        <p>Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      </section>
+ 
+      <section>
+        <h2>5. Third Parties Overview</h2>
         <ul>
           <li><strong>Supabase Inc.</strong> – EU servers, Frankfurt. <a href="https://supabase.com/privacy" target="_blank">Privacy Policy</a></li>
           <li><strong>Groq Inc.</strong> – AI processing. <a href="https://groq.com/privacy-policy/" target="_blank">Privacy Policy</a></li>
+          <li><strong>Google (Gemini API & AdMob)</strong> – AI processing and advertising. <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
+          <li><strong>Cerebras Systems Inc.</strong> – AI processing. <a href="https://www.cerebras.ai/privacy-policy" target="_blank">Privacy Policy</a></li>
           <li><strong>Open Food Facts</strong> – Public food database for barcode scanner. No registration, no personal data.</li>
         </ul>
       </section>
-
+ 
       <section>
-        <h2>5. Progress Photos</h2>
-        <p>Photos you take in the app are stored <strong>exclusively locally</strong> on your device. They are never transmitted to our servers or third parties.</p>
+        <h2>6. Progress Photos</h2>
+        <p>Photos you take in the app are stored <strong>exclusively locally</strong> on your device. They are never transmitted to our servers or third parties. If you include your photos in a backup, they only leave your device if you share the backup file yourself (e.g. via email or cloud storage).</p>
       </section>
-
+ 
       <section>
-        <h2>6. Push Notifications</h2>
+        <h2>7. Push Notifications</h2>
         <p>Push notifications are scheduled and sent locally on your device. No data is transmitted to external servers for push notifications.</p>
       </section>
-
+ 
       <section>
-        <h2>7. Google Health Connect (Android)</h2>
+        <h2>8. Google Health Connect (Android)</h2>
         <p>When you connect Health Connect, the app reads health data (weight, steps, calories, workouts) from Google Health Connect. This data is <strong>not transmitted to our servers</strong> – it is only used locally in the app.</p>
       </section>
-
+ 
       <section>
-        <h2>8. Your Rights (GDPR)</h2>
+        <h2>9. Your Rights (GDPR)</h2>
         <ul>
           <li><strong>Access:</strong> You have the right to know what data we process.</li>
           <li><strong>Deletion:</strong> Since all data is stored locally, you can delete it completely at any time by uninstalling the app.</li>
-          <li><strong>Withdrawal:</strong> You can revoke granted permissions at any time in your device's app settings.</li>
+          <li><strong>Withdrawal:</strong> You can revoke granted permissions and your advertising consent at any time in the app settings.</li>
           <li><strong>Complaint:</strong> You have the right to lodge a complaint with a data protection authority.</li>
         </ul>
         <p>For inquiries contact: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
       </section>
-
+ 
       <section>
-        <h2>9. Changes to This Privacy Policy</h2>
+        <h2>10. Changes to This Privacy Policy</h2>
         <p>We reserve the right to update this privacy policy. The current version is always available at this URL. We will notify you in the app of any significant changes.</p>
       </section>
     </div>
-
+ 
     <footer>
       <p>© 2026 Lars Vizethum · AI Trainer App</p>
       <p style="margin-top: 8px;"><a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
     </footer>
   </div>
-
+ 
   <script>
     function setLang(lang) {
       document.body.className = lang === 'en' ? 'en' : '';
@@ -208,3 +226,4 @@
   </script>
 </body>
 </html>
+ 
