@@ -47,93 +47,105 @@
       <section>
         <h2>1. Verantwortlicher</h2>
         <p>Lars Vizethum<br>Bayern, Deutschland<br>E-Mail: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
-        <p class="date">Stand: September 2026</p>
+        <p class="date">Stand: Dezember 2026</p>
       </section>
 
       <section>
-        <h2>2. Welche Daten wir verarbeiten</h2>
+        <h2>2. Grundsatz: Daten bleiben lokal</h2>
         <div class="highlight">
-          <strong>Alle persönlichen Daten bleiben auf deinem Gerät.</strong> Wir speichern keine personenbezogenen Daten auf unseren Servern.
+          <strong>Deine Trainings-, Ernährungs- und Körperdaten liegen auf deinem Gerät.</strong> Wir führen keine Nutzerkonten und speichern diese Inhalte nicht auf unseren Servern.
         </div>
-        <p>Die App speichert folgende Daten <strong>ausschließlich lokal</strong> auf deinem Gerät:</p>
+        <p>Lokal gespeichert werden:</p>
         <ul>
           <li>Körperdaten (Gewicht, Größe, Alter, Körperfettanteil)</li>
-          <li>Trainingsziele und -pläne</li>
-          <li>Ernährungsprofil und -pläne</li>
-          <li>Trainings- und Ernährungsprotokolle</li>
-          <li>Fortschrittsfotos (nur lokal, werden nicht übertragen)</li>
-          <li>Benachrichtigungseinstellungen</li>
+          <li>Trainingsziele, -pläne und -protokolle</li>
+          <li>Ernährungsprofil, -pläne und -protokolle</li>
+          <li>Persönliche Ziele, Rekorde, Abzeichen und Punkte</li>
+          <li>Fortschrittsfotos</li>
+          <li>Einstellungen und Benachrichtigungen</li>
         </ul>
+        <p>Eine Ausnahme bilden die unten beschriebenen Funktionen (KI, Werbung, Einladungsprogramm).</p>
       </section>
 
       <section>
-        <h2>3. KI-Funktionen & Datenübertragung</h2>
-        <p>Für die Erstellung von KI-generierten Plänen und Analysen werden deine <strong>Eingaben</strong> (Ziele, Körperdaten, Ernährungsprofil) verschlüsselt an unseren Backend-Server übertragen:</p>
+        <h2>3. KI-Funktionen und Datenübertragung</h2>
+        <p>Wenn du eine KI-Funktion nutzt, werden die dafür nötigen Eingaben verschlüsselt (HTTPS/TLS) an unseren Proxy-Server (Supabase, Frankfurt/EU) gesendet und von dort an einen KI-Anbieter weitergeleitet. Je nach Funktion sind das:</p>
         <ul>
-          <li><strong>Supabase</strong> (EU, Frankfurt/Main): Als sicherer Proxy-Server. Deine Daten werden dort <strong>nicht dauerhaft gespeichert</strong>.</li>
-          <li><strong>Groq API</strong>, <strong>Google Gemini API</strong> und <strong>Cerebras API</strong>: Verarbeitung der KI-Anfragen. Aus Zuverlässigkeitsgründen wird automatisch zwischen diesen Anbietern gewechselt, falls einer nicht verfügbar ist. Eingaben werden für die Verarbeitung weitergeleitet und danach nicht dauerhaft gespeichert.</li>
+          <li>Ziele, Körperdaten und Ernährungsprofil (Plan-Erstellung)</li>
+          <li>der Durchschnitt deiner Schritte der letzten 7 Tage aus Health Connect, falls du Health Connect verbunden hast</li>
+          <li>Zusammenfassungen deiner Trainings- und Ernährungsdaten (Analyse, KI-Wochenrückblick)</li>
+          <li>deine Nachrichten im KI-Chat</li>
+          <li>ein Foto deiner Mahlzeit, wenn du die Kalorienschätzung per Foto nutzt (nur an Google Gemini)</li>
         </ul>
-        <p>Alle Übertragungen erfolgen verschlüsselt via HTTPS/TLS. Die API-Schlüssel sind ausschließlich auf unserem Server hinterlegt und nicht im App-Code enthalten.</p>
+        <p><strong>Anbieter:</strong> Groq, Google (Gemini) – bei Ausfall wird automatisch zwischen ihnen gewechselt. Groq speichert Anfragen nach eigenen Angaben standardmäßig nicht, kann sie aber zur Fehlerbehebung oder Missbrauchsprüfung bis zu 30 Tage protokollieren (Server in den USA). Google verarbeitet Anfragen an die Gemini API nach den Gemini-API-Zusatzbedingungen und kann sie zur Missbrauchserkennung zeitlich begrenzt protokollieren. Bitte gib im Chat keine Informationen ein, die du nicht teilen möchtest.</p>
+        <p><strong>Auf unserem Server</strong> speichern wir die Inhalte deiner Anfragen und der KI-Antworten nicht. Wir protokollieren lediglich technische Nutzungsdaten (Funktionsart, verwendetes Modell, Token-Anzahl, Dauer, Fehlercode) ohne Geräte-Kennung und ohne Inhalt, um Stabilität und Kosten zu überwachen (Art. 6 Abs. 1 lit. f DSGVO).</p>
+        <p><strong>Rechtsgrundlage:</strong> Die Verarbeitung ist zur Bereitstellung der von dir angeforderten Funktion erforderlich (Art. 6 Abs. 1 lit. b DSGVO). Soweit Gesundheitsdaten betroffen sind (z. B. Körperdaten, Schritte), erfolgt sie auf Grundlage deiner ausdrücklichen Einwilligung durch die Nutzung der jeweiligen Funktion (Art. 9 Abs. 2 lit. a DSGVO). Du kannst die Funktionen jederzeit unbenutzt lassen; die App ist auch ohne KI nutzbar.</p>
       </section>
 
       <section>
-        <h2>4. Freund-einladen-Funktion (Empfehlungsprogramm)</h2>
-        <p>Wenn du die „Freund einladen"-Funktion in den App-Einstellungen nutzt oder die App über einen Einladungslink installierst, verarbeiten wir zusätzlich folgende Daten:</p>
+        <h2>4. Einladungsprogramm (Freund einladen)</h2>
+        <p>Wenn du die Funktion nutzt oder die App über einen Einladungslink installierst, verarbeiten wir:</p>
         <ul>
-          <li>Eine <strong>anonyme Geräte-Kennung</strong> deines Android-Geräts (keine Rückschlüsse auf deine Identität möglich)</li>
-          <li>Den <strong>Einladungscode</strong>, über den die Installation erfolgt ist (ausgelesen über die Google Play Install Referrer API beim ersten App-Start)</li>
-          <li>Den Status der Einladung (installiert / aktiv geworden / Prämie vergeben)</li>
+          <li>eine <strong>pseudonyme Geräte-Kennung</strong> (Android-ID deines Geräts)</li>
+          <li>den <strong>Einladungscode</strong>, ausgelesen über die Google Play Install Referrer API beim ersten Start (nur ein Code mit dem Präfix „ref_“; andere Referrer-Angaben wie Werbe- oder Kampagnenparameter werden weder gespeichert noch übertragen)</li>
+          <li>den Status der Einladung (installiert / aktiv / Prämie vergeben)</li>
         </ul>
-        <p>Diese Daten werden verwendet, um Einladung und Prämie (werbefreie Nutzung) korrekt zwischen einladender und eingeladener Person zuzuordnen, und über unseren Backend-Server (Supabase, Frankfurt/EU) verarbeitet und gespeichert. Es werden keine Namen, Kontakte, Telefonnummern oder sonstige personenbezogenen Daten übertragen.</p>
+        <p>Zweck ist die korrekte Zuordnung von Einladung und Prämie (werbefreie Nutzung). Die Daten werden bei Supabase (Frankfurt/EU) gespeichert und <strong>12 Monate nach Aktivierung bzw. Prämienvergabe gelöscht</strong>. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Prämienversprechen) sowie lit. f (Missbrauchsvermeidung). Es werden keine Namen, Kontakte oder Telefonnummern übertragen. Google stellt uns über die Play Console zusätzlich aggregierte Statistiken zur Herkunft von Installationen bereit; diese enthalten keine Einzelpersonen.</p>
       </section>
 
       <section>
-        <h2>5. Werbung</h2>
-        <p>Wir zeigen Werbung über <strong>Google AdMob</strong> an, um die App kostenlos anbieten zu können. AdMob kann dafür Geräte-Kennungen (Werbe-ID) und Nutzungsdaten verarbeiten, um Anzeigen anzuzeigen und deren Wirksamkeit zu messen.</p>
-        <p>Nutzer im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz werden beim ersten App-Start um Einwilligung gebeten (Consent-Management-Plattform gemäß IAB TCF). Diese Einwilligung kann jederzeit in den App-Einstellungen unter „Werbe-Datenschutz" geändert werden. Ohne Einwilligung werden nur nicht-personalisierte Anzeigen ausgeliefert.</p>
+        <h2>5. Werbung (Google AdMob)</h2>
+        <p>Wir zeigen Werbung über <strong>Google AdMob</strong> an, um die App kostenlos anzubieten. AdMob kann dafür Geräte-Kennungen (Werbe-ID) und Nutzungsdaten verarbeiten.</p>
+        <p>Im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz fragen wir beim ersten Start um Einwilligung (Consent-Plattform nach IAB TCF). Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Du kannst sie jederzeit in den App-Einstellungen unter „Werbe-Datenschutz“ ändern oder widerrufen. Ohne Einwilligung werden nur nicht-personalisierte Anzeigen ausgeliefert.</p>
         <p>Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
       </section>
 
       <section>
         <h2>6. Drittanbieter im Überblick</h2>
         <ul>
-          <li><strong>Supabase Inc.</strong> – EU-Server, Frankfurt. Proxy-Server für KI-Anfragen und Speicherung der Empfehlungsdaten. <a href="https://supabase.com/privacy" target="_blank">Datenschutz</a></li>
-          <li><strong>Groq Inc.</strong> – KI-Verarbeitung. <a href="https://groq.com/privacy-policy/" target="_blank">Datenschutz</a></li>
-          <li><strong>Google (Gemini API, AdMob & Play Install Referrer API)</strong> – KI-Verarbeitung, Werbung und Erkennung von Einladungslinks bei der Installation. <a href="https://policies.google.com/privacy" target="_blank">Datenschutz</a></li>
-          <li><strong>Cerebras Systems Inc.</strong> – KI-Verarbeitung. <a href="https://www.cerebras.ai/privacy-policy" target="_blank">Datenschutz</a></li>
-          <li><strong>Open Food Facts</strong> – Öffentliche Lebensmitteldatenbank für Barcode-Scanner. Keine Registrierung, keine personenbezogenen Daten.</li>
+          <li><strong>Supabase Inc.</strong> – Proxy für KI-Anfragen und Speicherung der Einladungsdaten (Server Frankfurt/EU). <a href="https://supabase.com/privacy" target="_blank">Datenschutz</a></li>
+          <li><strong>Groq Inc.</strong> (USA) – KI-Verarbeitung. <a href="https://groq.com/privacy-policy/" target="_blank">Datenschutz</a></li>
+          <li><strong>Google</strong> (Gemini API, AdMob, Play Install Referrer API) – KI-Verarbeitung, Werbung, Erkennung von Einladungslinks. <a href="https://policies.google.com/privacy" target="_blank">Datenschutz</a></li>
+          <li><strong>Open Food Facts</strong> – öffentliche Lebensmitteldatenbank für den Barcode-Scanner; es werden nur Barcodes abgefragt, keine personenbezogenen Daten.</li>
         </ul>
+        <p><strong>Drittland-Übermittlung:</strong> Einige Anbieter (z. B. Groq, Google) verarbeiten Daten auch in den USA. Soweit erforderlich, stützt sich die Übermittlung auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln (Art. 44 ff. DSGVO).</p>
       </section>
 
       <section>
         <h2>7. Fortschrittsfotos</h2>
-        <p>Fotos die du in der App aufnimmst werden <strong>ausschließlich lokal</strong> auf deinem Gerät gespeichert. Sie werden niemals an unsere Server oder Dritte übertragen. Nimmst du deine Fotos in ein Backup auf, verlassen sie dein Gerät nur, wenn du die Backup-Datei selbst teilst (z.B. per E-Mail oder Cloud-Speicher).</p>
+        <p>Fotos, die du in der App aufnimmst, werden <strong>ausschließlich lokal</strong> gespeichert und nicht an uns oder Dritte übertragen. Nimmst du sie in ein Backup auf, verlassen sie dein Gerät nur, wenn du die Backup-Datei selbst teilst.</p>
       </section>
 
       <section>
-        <h2>8. Push-Benachrichtigungen</h2>
-        <p>Push-Benachrichtigungen werden lokal auf deinem Gerät geplant und versendet. Es werden keine Daten für Push-Benachrichtigungen an externe Server übermittelt.</p>
+        <h2>8. Benachrichtigungen</h2>
+        <p>Erinnerungen werden lokal auf deinem Gerät geplant und versendet. Dafür werden keine Daten an externe Server übermittelt.</p>
       </section>
 
       <section>
         <h2>9. Google Health Connect (Android)</h2>
-        <p>Wenn du Health Connect verbindest, liest die App Gesundheitsdaten (Gewicht, Schritte, Kalorien, Workouts) von Google Health Connect. Diese Daten werden <strong>nicht an unsere Server übertragen</strong> – sie werden nur lokal in der App verwendet.</p>
+        <p>Wenn du Health Connect verbindest, liest die App Gesundheitsdaten (z. B. Gewicht, Schritte, Kalorien, Workouts) von deinem Gerät. Diese Daten werden nur lokal verwendet. <strong>Einzige Ausnahme:</strong> Der Durchschnitt deiner Schritte der letzten 7 Tage kann als Eingabe für die KI-Planerstellung (siehe Abschnitt 3) übertragen werden. Der Zugriff ist freiwillig und lässt sich jederzeit in Health Connect widerrufen.</p>
       </section>
 
       <section>
-        <h2>10. Deine Rechte (DSGVO)</h2>
+        <h2>10. Speicherdauer</h2>
+        <p>Lokale Daten bleiben, bis du sie löschst oder die App deinstallierst. Einladungsdaten werden nach 12 Monaten gelöscht (Abschnitt 4). Technische Nutzungsprotokolle des KI-Proxys enthalten keinen Personenbezug und werden nur für Betrieb und Kostenkontrolle genutzt.</p>
+      </section>
+
+      <section>
+        <h2>11. Deine Rechte (DSGVO)</h2>
         <ul>
-          <li><strong>Auskunft:</strong> Du hast das Recht zu erfahren, welche Daten wir verarbeiten.</li>
-          <li><strong>Löschung:</strong> Da die meisten Daten lokal gespeichert sind, kannst du sie jederzeit durch Deinstallation der App vollständig löschen. Die anonyme Geräte-Kennung für das Empfehlungsprogramm kannst du über eine Anfrage an uns löschen lassen.</li>
-          <li><strong>Widerruf:</strong> Du kannst erteilte Berechtigungen sowie deine Werbe-Einwilligung jederzeit in den App-Einstellungen widerrufen.</li>
-          <li><strong>Beschwerde:</strong> Du hast das Recht, dich bei einer Datenschutzbehörde zu beschweren.</li>
+          <li><strong>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit</strong> (Art. 15–20 DSGVO). Da die meisten Daten lokal liegen, kannst du sie durch Löschen bzw. Deinstallation selbst entfernen; die Geräte-Kennung im Einladungsprogramm löschen wir auf Anfrage.</li>
+          <li><strong>Widerspruch</strong> gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO).</li>
+          <li><strong>Widerruf</strong> erteilter Einwilligungen (Werbung, Health Connect) jederzeit mit Wirkung für die Zukunft.</li>
+          <li><strong>Beschwerde</strong> bei einer Datenschutzaufsichtsbehörde, in Bayern z. B. beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA).</li>
         </ul>
-        <p>Für Anfragen wende dich an: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
+        <p>Anfragen an: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
       </section>
 
       <section>
-        <h2>11. Änderungen dieser Datenschutzerklärung</h2>
-        <p>Wir behalten uns vor, diese Datenschutzerklärung zu aktualisieren. Die aktuelle Version ist stets unter dieser URL abrufbar. Bei wesentlichen Änderungen informieren wir dich in der App.</p>
+        <h2>12. Mindestalter und Änderungen</h2>
+        <p>Die App richtet sich ausschließlich an Personen ab 18 Jahren.</p>
+        <p>Wir behalten uns vor, diese Erklärung zu aktualisieren. Die aktuelle Version ist stets unter dieser URL und in der App abrufbar.</p>
       </section>
     </div>
 
@@ -142,93 +154,105 @@
       <section>
         <h2>1. Controller</h2>
         <p>Lars Vizethum<br>Bavaria, Germany<br>Email: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
-        <p class="date">Last updated: September 2026</p>
+        <p class="date">Last updated: December 2026</p>
       </section>
 
       <section>
-        <h2>2. Data We Process</h2>
+        <h2>2. Principle: data stays local</h2>
         <div class="highlight">
-          <strong>All personal data stays on your device.</strong> We do not store any personal data on our servers.
+          <strong>Your training, nutrition and body data live on your device.</strong> We run no user accounts and do not store this content on our servers.
         </div>
-        <p>The app stores the following data <strong>exclusively locally</strong> on your device:</p>
+        <p>Stored locally:</p>
         <ul>
           <li>Body data (weight, height, age, body fat percentage)</li>
-          <li>Training goals and plans</li>
-          <li>Nutrition profile and plans</li>
-          <li>Workout and nutrition logs</li>
-          <li>Progress photos (local only, never transmitted)</li>
-          <li>Notification settings</li>
+          <li>Training goals, plans and logs</li>
+          <li>Nutrition profile, plans and logs</li>
+          <li>Personal goals, records, badges and points</li>
+          <li>Progress photos</li>
+          <li>Settings and notifications</li>
         </ul>
+        <p>Exceptions are the features described below (AI, advertising, referral programme).</p>
       </section>
 
       <section>
-        <h2>3. AI Features & Data Transfer</h2>
-        <p>For AI-generated plans and analyses, your <strong>inputs</strong> (goals, body data, nutrition profile) are encrypted and transmitted to our backend server:</p>
+        <h2>3. AI Features and Data Transfer</h2>
+        <p>When you use an AI feature, the inputs it needs are sent encrypted (HTTPS/TLS) to our proxy server (Supabase, Frankfurt/EU) and forwarded to an AI provider. Depending on the feature this includes:</p>
         <ul>
-          <li><strong>Supabase</strong> (EU, Frankfurt/Main): Secure proxy server. Your data is <strong>not permanently stored</strong> there.</li>
-          <li><strong>Groq API</strong>, <strong>Google Gemini API</strong> and <strong>Cerebras API</strong>: AI processing. For reliability, the app automatically switches between these providers if one is unavailable. Inputs are forwarded for processing and not permanently stored afterward.</li>
+          <li>goals, body data and nutrition profile (plan generation)</li>
+          <li>your 7-day average step count from Health Connect, if you connected it</li>
+          <li>summaries of your training and nutrition data (analysis, AI weekly review)</li>
+          <li>your messages in the AI chat</li>
+          <li>a photo of your meal if you use photo calorie estimation (Google Gemini only)</li>
         </ul>
-        <p>All transmissions are encrypted via HTTPS/TLS. API keys are stored exclusively on our server and are not included in the app code.</p>
+        <p><strong>Providers:</strong> Groq and Google (Gemini) – the app switches automatically between them if one is unavailable. According to its own documentation, Groq does not retain requests by default but may log them for up to 30 days for troubleshooting or abuse checks (servers in the USA). Google processes Gemini API requests under the Gemini API Additional Terms and may log them for a limited time to detect abuse. Please do not enter information in the chat that you do not wish to share.</p>
+        <p><strong>On our server</strong> we do not store the content of requests or AI responses. We only log technical usage data (feature type, model, token count, duration, error code) without device identifier and without content, to monitor stability and cost (Art. 6(1)(f) GDPR).</p>
+        <p><strong>Legal basis:</strong> Processing is necessary to provide the feature you request (Art. 6(1)(b) GDPR). Where health-related data is involved (e.g. body data, steps), it is based on your explicit consent given by using the respective feature (Art. 9(2)(a) GDPR). You can leave these features unused; the app works without AI.</p>
       </section>
 
       <section>
-        <h2>4. Refer-a-Friend Feature</h2>
-        <p>If you use the "invite a friend" feature in the app settings, or install the app through an invitation link, we additionally process the following data:</p>
+        <h2>4. Referral Programme (Invite a Friend)</h2>
+        <p>If you use this feature or install the app via an invitation link, we process:</p>
         <ul>
-          <li>An <strong>anonymous device identifier</strong> of your Android device (does not allow any conclusion about your identity)</li>
-          <li>The <strong>invitation code</strong> used to install the app (read via the Google Play Install Referrer API on first app launch)</li>
-          <li>The invitation status (installed / became active / reward granted)</li>
+          <li>a <strong>pseudonymous device identifier</strong> (your device's Android ID)</li>
+          <li>the <strong>invitation code</strong>, read through the Google Play Install Referrer API on first launch (only a code with the prefix "ref_"; other referrer data such as ad or campaign parameters is neither stored nor transmitted)</li>
+          <li>the invitation status (installed / active / reward granted)</li>
         </ul>
-        <p>This data is used to correctly match the invitation and reward (ad-free usage) between the inviting and invited person, and is processed and stored via our backend server (Supabase, Frankfurt/EU). No names, contacts, phone numbers or other personal data are transmitted.</p>
+        <p>Purpose: correctly matching invitation and reward (ad-free use). Data is stored at Supabase (Frankfurt/EU) and <strong>deleted 12 months after activation or reward</strong>. Legal basis: Art. 6(1)(b) GDPR (reward promise) and (f) (abuse prevention). No names, contacts or phone numbers are transmitted. Google also provides us aggregated install-source statistics in the Play Console; these do not identify individuals.</p>
       </section>
 
       <section>
-        <h2>5. Advertising</h2>
-        <p>We display ads through <strong>Google AdMob</strong> to keep the app free to use. AdMob may process device identifiers (advertising ID) and usage data to serve ads and measure their effectiveness.</p>
-        <p>Users in the European Economic Area, the United Kingdom and Switzerland are asked for consent on first app launch (consent management platform per IAB TCF). This consent can be changed at any time in the app settings under "Ad privacy". Without consent, only non-personalised ads are served.</p>
+        <h2>5. Advertising (Google AdMob)</h2>
+        <p>We show ads via <strong>Google AdMob</strong> to keep the app free. AdMob may process device identifiers (advertising ID) and usage data.</p>
+        <p>In the European Economic Area, the UK and Switzerland we ask for consent on first launch (consent platform per IAB TCF). Legal basis is your consent (Art. 6(1)(a) GDPR, Section 25(1) TDDDG). You can change or withdraw it at any time in the app settings under "Ad privacy". Without consent only non-personalised ads are served.</p>
         <p>Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
       </section>
 
       <section>
         <h2>6. Third Parties Overview</h2>
         <ul>
-          <li><strong>Supabase Inc.</strong> – EU servers, Frankfurt. Proxy server for AI requests and storage of referral data. <a href="https://supabase.com/privacy" target="_blank">Privacy Policy</a></li>
-          <li><strong>Groq Inc.</strong> – AI processing. <a href="https://groq.com/privacy-policy/" target="_blank">Privacy Policy</a></li>
-          <li><strong>Google (Gemini API, AdMob & Play Install Referrer API)</strong> – AI processing, advertising, and detecting invitation links on install. <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
-          <li><strong>Cerebras Systems Inc.</strong> – AI processing. <a href="https://www.cerebras.ai/privacy-policy" target="_blank">Privacy Policy</a></li>
-          <li><strong>Open Food Facts</strong> – Public food database for barcode scanner. No registration, no personal data.</li>
+          <li><strong>Supabase Inc.</strong> – proxy for AI requests and storage of referral data (Frankfurt/EU servers). <a href="https://supabase.com/privacy" target="_blank">Privacy Policy</a></li>
+          <li><strong>Groq Inc.</strong> (USA) – AI processing. <a href="https://groq.com/privacy-policy/" target="_blank">Privacy Policy</a></li>
+          <li><strong>Google</strong> (Gemini API, AdMob, Play Install Referrer API) – AI processing, advertising, detection of invitation links. <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
+          <li><strong>Open Food Facts</strong> – public food database for the barcode scanner; only barcodes are queried, no personal data.</li>
         </ul>
+        <p><strong>Third-country transfers:</strong> Some providers (e.g. Groq, Google) also process data in the USA. Where required, transfers rely on the EU-US Data Privacy Framework or Standard Contractual Clauses (Art. 44 ff. GDPR).</p>
       </section>
 
       <section>
         <h2>7. Progress Photos</h2>
-        <p>Photos you take in the app are stored <strong>exclusively locally</strong> on your device. They are never transmitted to our servers or third parties. If you include your photos in a backup, they only leave your device if you share the backup file yourself (e.g. via email or cloud storage).</p>
+        <p>Photos you take in the app are stored <strong>exclusively locally</strong> and are not transmitted to us or third parties. If you include them in a backup, they only leave your device if you share the backup file yourself.</p>
       </section>
 
       <section>
-        <h2>8. Push Notifications</h2>
-        <p>Push notifications are scheduled and sent locally on your device. No data is transmitted to external servers for push notifications.</p>
+        <h2>8. Notifications</h2>
+        <p>Reminders are scheduled and delivered locally on your device. No data is sent to external servers for this.</p>
       </section>
 
       <section>
         <h2>9. Google Health Connect (Android)</h2>
-        <p>When you connect Health Connect, the app reads health data (weight, steps, calories, workouts) from Google Health Connect. This data is <strong>not transmitted to our servers</strong> – it is only used locally in the app.</p>
+        <p>If you connect Health Connect, the app reads health data (e.g. weight, steps, calories, workouts) from your device. This data is used locally only. <strong>Sole exception:</strong> your 7-day average step count may be sent as input for AI plan generation (see section 3). Access is voluntary and can be revoked in Health Connect at any time.</p>
       </section>
 
       <section>
-        <h2>10. Your Rights (GDPR)</h2>
+        <h2>10. Retention</h2>
+        <p>Local data remains until you delete it or uninstall the app. Referral data is deleted after 12 months (section 4). Technical usage logs of the AI proxy contain no personal reference and are used only for operation and cost control.</p>
+      </section>
+
+      <section>
+        <h2>11. Your Rights (GDPR)</h2>
         <ul>
-          <li><strong>Access:</strong> You have the right to know what data we process.</li>
-          <li><strong>Deletion:</strong> Since most data is stored locally, you can delete it completely at any time by uninstalling the app. You can request deletion of the anonymous device identifier used for the referral program by contacting us.</li>
-          <li><strong>Withdrawal:</strong> You can revoke granted permissions and your advertising consent at any time in the app settings.</li>
-          <li><strong>Complaint:</strong> You have the right to lodge a complaint with a data protection authority.</li>
+          <li><strong>Access, rectification, erasure, restriction, data portability</strong> (Art. 15–20 GDPR). Since most data is local, you can remove it yourself by deleting it or uninstalling; we delete the referral device identifier on request.</li>
+          <li><strong>Objection</strong> to processing based on legitimate interests (Art. 21 GDPR).</li>
+          <li><strong>Withdrawal</strong> of consent (advertising, Health Connect) at any time with effect for the future.</li>
+          <li><strong>Complaint</strong> to a supervisory authority, in Bavaria e.g. the Bavarian State Office for Data Protection Supervision (BayLDA).</li>
         </ul>
-        <p>For inquiries contact: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
+        <p>Requests to: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
       </section>
 
       <section>
-        <h2>11. Changes to This Privacy Policy</h2>
-        <p>We reserve the right to update this privacy policy. The current version is always available at this URL. We will notify you in the app of any significant changes.</p>
+        <h2>12. Minimum Age and Changes</h2>
+        <p>The app is intended for persons aged 18 and over only.</p>
+        <p>We may update this policy. The current version is always available at this URL and in the app.</p>
       </section>
     </div>
 
