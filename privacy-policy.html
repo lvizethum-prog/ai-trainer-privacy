@@ -63,6 +63,7 @@
           <li>Persönliche Ziele, Rekorde, Abzeichen und Punkte</li>
           <li>Fortschrittsfotos</li>
           <li>Einstellungen und Benachrichtigungen</li>
+          <li>dein Begleiter (Name, Aussehen, Ausrüstung) und die Anzeige im Startbildschirm-Widget</li>
         </ul>
         <p>Eine Ausnahme bilden die unten beschriebenen Funktionen (KI, Werbung, Einladungsprogramm).</p>
       </section>
@@ -76,8 +77,9 @@
           <li>Zusammenfassungen deiner Trainings- und Ernährungsdaten (Analyse, KI-Wochenrückblick)</li>
           <li>deine Nachrichten im KI-Chat</li>
           <li>ein Foto deiner Mahlzeit, wenn du die Kalorienschätzung per Foto nutzt (nur an Google Gemini)</li>
+          <li>bei Ernährungsplänen in manchen App-Sprachen ein Hinweis auf die landestypische Küche, abgeleitet aus App-Sprache und Ländereinstellung deines Handys (kein Standort)</li>
         </ul>
-        <p><strong>Anbieter:</strong> Groq, Google (Gemini) – bei Ausfall wird automatisch zwischen ihnen gewechselt. Groq speichert Anfragen nach eigenen Angaben standardmäßig nicht, kann sie aber zur Fehlerbehebung oder Missbrauchsprüfung bis zu 30 Tage protokollieren (Server in den USA). Google verarbeitet Anfragen an die Gemini API nach den Gemini-API-Zusatzbedingungen und kann sie zur Missbrauchserkennung zeitlich begrenzt protokollieren. Bitte gib im Chat keine Informationen ein, die du nicht teilen möchtest.</p>
+        <p><strong>Anbieter:</strong> Google (Gemini), Cerebras und Groq – bei Ausfall wird automatisch zwischen ihnen gewechselt. Cerebras verarbeitet Anfragen auf Servern in den USA. Groq speichert Anfragen nach eigenen Angaben standardmäßig nicht, kann sie aber zur Fehlerbehebung oder Missbrauchsprüfung bis zu 30 Tage protokollieren (Server in den USA). Google verarbeitet Anfragen an die Gemini API nach den Gemini-API-Zusatzbedingungen und kann sie zur Missbrauchserkennung zeitlich begrenzt protokollieren. Bitte gib im Chat keine Informationen ein, die du nicht teilen möchtest.</p>
         <p><strong>Auf unserem Server</strong> speichern wir die Inhalte deiner Anfragen und der KI-Antworten nicht. Wir protokollieren lediglich technische Nutzungsdaten (Funktionsart, verwendetes Modell, Token-Anzahl, Dauer, Fehlercode) ohne Geräte-Kennung und ohne Inhalt, um Stabilität und Kosten zu überwachen (Art. 6 Abs. 1 lit. f DSGVO).</p>
         <p><strong>Rechtsgrundlage:</strong> Die Verarbeitung ist zur Bereitstellung der von dir angeforderten Funktion erforderlich (Art. 6 Abs. 1 lit. b DSGVO). Soweit Gesundheitsdaten betroffen sind (z. B. Körperdaten, Schritte), erfolgt sie auf Grundlage deiner ausdrücklichen Einwilligung durch die Nutzung der jeweiligen Funktion (Art. 9 Abs. 2 lit. a DSGVO). Du kannst die Funktionen jederzeit unbenutzt lassen; die App ist auch ohne KI nutzbar.</p>
       </section>
@@ -105,10 +107,11 @@
         <ul>
           <li><strong>Supabase Inc.</strong> – Proxy für KI-Anfragen und Speicherung der Einladungsdaten (Server Frankfurt/EU). <a href="https://supabase.com/privacy" target="_blank">Datenschutz</a></li>
           <li><strong>Groq Inc.</strong> (USA) – KI-Verarbeitung. <a href="https://groq.com/privacy-policy/" target="_blank">Datenschutz</a></li>
+          <li><strong>Cerebras Systems Inc.</strong> (USA) – KI-Verarbeitung. <a href="https://www.cerebras.ai/privacy-policy" target="_blank">Datenschutz</a></li>
           <li><strong>Google</strong> (Gemini API, AdMob, Play Install Referrer API) – KI-Verarbeitung, Werbung, Erkennung von Einladungslinks. <a href="https://policies.google.com/privacy" target="_blank">Datenschutz</a></li>
           <li><strong>Open Food Facts</strong> – öffentliche Lebensmitteldatenbank für den Barcode-Scanner; es werden nur Barcodes abgefragt, keine personenbezogenen Daten.</li>
         </ul>
-        <p><strong>Drittland-Übermittlung:</strong> Einige Anbieter (z. B. Groq, Google) verarbeiten Daten auch in den USA. Soweit erforderlich, stützt sich die Übermittlung auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln (Art. 44 ff. DSGVO).</p>
+        <p><strong>Drittland-Übermittlung:</strong> Einige Anbieter (z. B. Groq, Cerebras, Google) verarbeiten Daten auch in den USA. Soweit erforderlich, stützt sich die Übermittlung auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln (Art. 44 ff. DSGVO).</p>
       </section>
 
       <section>
@@ -117,33 +120,38 @@
       </section>
 
       <section>
-        <h2>8. Benachrichtigungen</h2>
+        <h2>8. Spracheingabe (Mikrofon)</h2>
+        <p>Du kannst Sätze im Training per Sprache eintragen. Dafür fragt die App nach der Mikrofon-Berechtigung. Die Spracherkennung läuft <strong>ausschließlich auf deinem Gerät</strong> (Spracherkennung des Android-Systems im Offline-Modus). Die Aufnahme wird nicht gespeichert und nicht an uns oder Dritte übertragen; die App erhält nur den erkannten Text. Unterstützt dein Gerät keine Offline-Erkennung, ist die Funktion nicht verfügbar. Die Berechtigung kannst du jederzeit in den Android-Einstellungen entziehen.</p>
+      </section>
+
+      <section>
+        <h2>9. Benachrichtigungen</h2>
         <p>Erinnerungen werden lokal auf deinem Gerät geplant und versendet. Dafür werden keine Daten an externe Server übermittelt.</p>
       </section>
 
       <section>
-        <h2>9. Google Health Connect (Android)</h2>
-        <p>Wenn du Health Connect verbindest, liest die App Gesundheitsdaten (z. B. Gewicht, Schritte, Kalorien, Workouts) von deinem Gerät. Diese Daten werden nur lokal verwendet. <strong>Einzige Ausnahme:</strong> Der Durchschnitt deiner Schritte der letzten 7 Tage kann als Eingabe für die KI-Planerstellung (siehe Abschnitt 3) übertragen werden. Der Zugriff ist freiwillig und lässt sich jederzeit in Health Connect widerrufen.</p>
+        <h2>10. Google Health Connect (Android)</h2>
+        <p>Wenn du Health Connect verbindest, liest die App Gesundheitsdaten von deinem Gerät: Gewicht, Schritte, Kalorien, Herzfrequenz, Schlaf und Trainingseinheiten. Sie schreibt auf deinen Wunsch dein Gewicht und gespeicherte Trainings als Einheiten zurück. Diese Daten werden nur lokal verwendet (z. B. für Auswertungen und die Stimmung deines Begleiters). <strong>Einzige Ausnahme:</strong> Der Durchschnitt deiner Schritte der letzten 7 Tage kann als Eingabe für die KI-Planerstellung (siehe Abschnitt 3) übertragen werden. Der Zugriff ist freiwillig und lässt sich jederzeit in Health Connect widerrufen.</p>
       </section>
 
       <section>
-        <h2>10. Speicherdauer</h2>
+        <h2>11. Speicherdauer</h2>
         <p>Lokale Daten bleiben, bis du sie löschst oder die App deinstallierst. Einladungsdaten werden nach 12 Monaten gelöscht (Abschnitt 4). Technische Nutzungsprotokolle des KI-Proxys enthalten keinen Personenbezug und werden nur für Betrieb und Kostenkontrolle genutzt.</p>
       </section>
 
       <section>
-        <h2>11. Deine Rechte (DSGVO)</h2>
+        <h2>12. Deine Rechte (DSGVO)</h2>
         <ul>
           <li><strong>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit</strong> (Art. 15–20 DSGVO). Da die meisten Daten lokal liegen, kannst du sie durch Löschen bzw. Deinstallation selbst entfernen; die Geräte-Kennung im Einladungsprogramm löschen wir auf Anfrage.</li>
           <li><strong>Widerspruch</strong> gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO).</li>
-          <li><strong>Widerruf</strong> erteilter Einwilligungen (Werbung, Health Connect) jederzeit mit Wirkung für die Zukunft.</li>
+          <li><strong>Widerruf</strong> erteilter Einwilligungen (Werbung, Health Connect, Mikrofon) jederzeit mit Wirkung für die Zukunft.</li>
           <li><strong>Beschwerde</strong> bei einer Datenschutzaufsichtsbehörde, in Bayern z. B. beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA).</li>
         </ul>
         <p>Anfragen an: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
       </section>
 
       <section>
-        <h2>12. Mindestalter und Änderungen</h2>
+        <h2>13. Mindestalter und Änderungen</h2>
         <p>Die App richtet sich ausschließlich an Personen ab 18 Jahren.</p>
         <p>Wir behalten uns vor, diese Erklärung zu aktualisieren. Die aktuelle Version ist stets unter dieser URL und in der App abrufbar.</p>
       </section>
@@ -170,6 +178,7 @@
           <li>Personal goals, records, badges and points</li>
           <li>Progress photos</li>
           <li>Settings and notifications</li>
+          <li>your companion (name, look, gear) and the home screen widget display</li>
         </ul>
         <p>Exceptions are the features described below (AI, advertising, referral programme).</p>
       </section>
@@ -183,8 +192,9 @@
           <li>summaries of your training and nutrition data (analysis, AI weekly review)</li>
           <li>your messages in the AI chat</li>
           <li>a photo of your meal if you use photo calorie estimation (Google Gemini only)</li>
+          <li>for nutrition plans in some app languages, a hint about local cuisine derived from the app language and your phone's region setting (not your location)</li>
         </ul>
-        <p><strong>Providers:</strong> Groq and Google (Gemini) – the app switches automatically between them if one is unavailable. According to its own documentation, Groq does not retain requests by default but may log them for up to 30 days for troubleshooting or abuse checks (servers in the USA). Google processes Gemini API requests under the Gemini API Additional Terms and may log them for a limited time to detect abuse. Please do not enter information in the chat that you do not wish to share.</p>
+        <p><strong>Providers:</strong> Google (Gemini), Cerebras and Groq – the app switches automatically between them if one is unavailable. Cerebras processes requests on servers in the USA. According to its own documentation, Groq does not retain requests by default but may log them for up to 30 days for troubleshooting or abuse checks (servers in the USA). Google processes Gemini API requests under the Gemini API Additional Terms and may log them for a limited time to detect abuse. Please do not enter information in the chat that you do not wish to share.</p>
         <p><strong>On our server</strong> we do not store the content of requests or AI responses. We only log technical usage data (feature type, model, token count, duration, error code) without device identifier and without content, to monitor stability and cost (Art. 6(1)(f) GDPR).</p>
         <p><strong>Legal basis:</strong> Processing is necessary to provide the feature you request (Art. 6(1)(b) GDPR). Where health-related data is involved (e.g. body data, steps), it is based on your explicit consent given by using the respective feature (Art. 9(2)(a) GDPR). You can leave these features unused; the app works without AI.</p>
       </section>
@@ -212,10 +222,11 @@
         <ul>
           <li><strong>Supabase Inc.</strong> – proxy for AI requests and storage of referral data (Frankfurt/EU servers). <a href="https://supabase.com/privacy" target="_blank">Privacy Policy</a></li>
           <li><strong>Groq Inc.</strong> (USA) – AI processing. <a href="https://groq.com/privacy-policy/" target="_blank">Privacy Policy</a></li>
+          <li><strong>Cerebras Systems Inc.</strong> (USA) – AI processing. <a href="https://www.cerebras.ai/privacy-policy" target="_blank">Privacy Policy</a></li>
           <li><strong>Google</strong> (Gemini API, AdMob, Play Install Referrer API) – AI processing, advertising, detection of invitation links. <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
           <li><strong>Open Food Facts</strong> – public food database for the barcode scanner; only barcodes are queried, no personal data.</li>
         </ul>
-        <p><strong>Third-country transfers:</strong> Some providers (e.g. Groq, Google) also process data in the USA. Where required, transfers rely on the EU-US Data Privacy Framework or Standard Contractual Clauses (Art. 44 ff. GDPR).</p>
+        <p><strong>Third-country transfers:</strong> Some providers (e.g. Groq, Cerebras, Google) also process data in the USA. Where required, transfers rely on the EU-US Data Privacy Framework or Standard Contractual Clauses (Art. 44 ff. GDPR).</p>
       </section>
 
       <section>
@@ -224,33 +235,38 @@
       </section>
 
       <section>
-        <h2>8. Notifications</h2>
+        <h2>8. Voice Input (Microphone)</h2>
+        <p>You can log sets by voice during a workout. For this the app asks for microphone permission. Speech recognition runs <strong>exclusively on your device</strong> (Android system speech recognition in offline mode). The audio is not stored and not sent to us or third parties; the app only receives the recognised text. If your device does not support offline recognition, the feature is unavailable. You can revoke the permission at any time in Android settings.</p>
+      </section>
+
+      <section>
+        <h2>9. Notifications</h2>
         <p>Reminders are scheduled and delivered locally on your device. No data is sent to external servers for this.</p>
       </section>
 
       <section>
-        <h2>9. Google Health Connect (Android)</h2>
-        <p>If you connect Health Connect, the app reads health data (e.g. weight, steps, calories, workouts) from your device. This data is used locally only. <strong>Sole exception:</strong> your 7-day average step count may be sent as input for AI plan generation (see section 3). Access is voluntary and can be revoked in Health Connect at any time.</p>
+        <h2>10. Google Health Connect (Android)</h2>
+        <p>If you connect Health Connect, the app reads health data from your device: weight, steps, calories, heart rate, sleep and exercise sessions. At your request it writes your weight and saved workouts back as exercise sessions. This data is used locally only (e.g. for statistics and your companion's mood). <strong>Sole exception:</strong> your 7-day average step count may be sent as input for AI plan generation (see section 3). Access is voluntary and can be revoked in Health Connect at any time.</p>
       </section>
 
       <section>
-        <h2>10. Retention</h2>
+        <h2>11. Retention</h2>
         <p>Local data remains until you delete it or uninstall the app. Referral data is deleted after 12 months (section 4). Technical usage logs of the AI proxy contain no personal reference and are used only for operation and cost control.</p>
       </section>
 
       <section>
-        <h2>11. Your Rights (GDPR)</h2>
+        <h2>12. Your Rights (GDPR)</h2>
         <ul>
           <li><strong>Access, rectification, erasure, restriction, data portability</strong> (Art. 15–20 GDPR). Since most data is local, you can remove it yourself by deleting it or uninstalling; we delete the referral device identifier on request.</li>
           <li><strong>Objection</strong> to processing based on legitimate interests (Art. 21 GDPR).</li>
-          <li><strong>Withdrawal</strong> of consent (advertising, Health Connect) at any time with effect for the future.</li>
+          <li><strong>Withdrawal</strong> of consent (advertising, Health Connect, microphone) at any time with effect for the future.</li>
           <li><strong>Complaint</strong> to a supervisory authority, in Bavaria e.g. the Bavarian State Office for Data Protection Supervision (BayLDA).</li>
         </ul>
         <p>Requests to: <a href="mailto:OmniCreativeWorks@gmail.com">OmniCreativeWorks@gmail.com</a></p>
       </section>
 
       <section>
-        <h2>12. Minimum Age and Changes</h2>
+        <h2>13. Minimum Age and Changes</h2>
         <p>The app is intended for persons aged 18 and over only.</p>
         <p>We may update this policy. The current version is always available at this URL and in the app.</p>
       </section>
